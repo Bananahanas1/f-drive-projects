@@ -1,0 +1,18 @@
+{
+  "tts": {
+    "provider": "edge-tts",
+    "voice": "sv-SE-SofieNeural",
+    "gender": "female",
+    "online": true,
+    "requiresApiKey": false
+  },
+  "stt": {
+    "provider": "whisper.cpp",
+    "model": "base",
+    "language": "sv",
+    "online": false,
+    "requiresApiKey": false
+  },
+  "tests": "F:\\Jarvis-Free-Native\\voice\\tests\\RunAllVoiceTests.ps1",
+  "notes": "Production-shaped voice pipeline prototype. No browser lab, no Jarvis-clean file edits."
+}

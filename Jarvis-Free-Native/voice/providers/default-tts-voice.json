@@ -1,0 +1,11 @@
+{
+  "provider": "edge-tts",
+  "voice": "sv-SE-SofieNeural",
+  "gender": "female",
+  "runtime": "F:\\Jarvis-Free-Native\\voice\\providers\\edge-tts\\.venv\\Scripts\\python.exe",
+  "helper": "F:\\Jarvis-Free-Native\\voice\\InvokeSofieTts.ps1",
+  "outputFormat": "mp3",
+  "online": true,
+  "requiresApiKey": false,
+  "notes": "Default female Swedish voice for Jarvis-Free-Native. Sofie uses Microsoft Edge online TTS through edge-tts with no API key. Keep this outside Jarvis-clean until integration is approved."
+}

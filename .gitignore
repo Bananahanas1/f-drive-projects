@@ -1,0 +1,19 @@
+# Secrets - ladda inte upp lösenord/API-nycklar
+.env
+.env.*
+
+# Git history från gamla repos - undvik repo inuti repo
+.git/
+
+# Windows/Mac skräpfiler
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Loggar/temp
+*.log
+*.tmp
+*.temp

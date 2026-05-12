@@ -1,0 +1,20 @@
+{
+  "AppRoot": "F:\\Jarvis-Free-Native",
+  "WorkspaceRoot": "F:\\Jarvis-Free-Native\\workspace",
+  "DataRoot": "F:\\Jarvis-Free-Native\\data",
+  "TtsCacheRoot": "F:\\Jarvis-Free-Native\\.tts_cache",
+  "OllamaEndpoint": "http://127.0.0.1:11434/api/chat",
+  "ModelName": "qwen2.5-coder:7b",
+  "City": "Stockholm",
+  "TerminalTimeoutMs": 120000,
+  "AllowedWriteExtensions": [
+    ".md",
+    ".txt",
+    ".json",
+    ".cs",
+    ".html",
+    ".css",
+    ".js",
+    ".ps1"
+  ]
+}

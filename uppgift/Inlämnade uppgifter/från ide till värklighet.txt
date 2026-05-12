@@ -1,0 +1,62 @@
+Från idé till verklighetscheck
+
+Del 1 Min projektidé och SWOT-analys
+
+Jag vill skapa en tjänst för människor för att skydda deras personuppgifter och integritet på internet. Deras personuppgifter finns på till exempel Eniro, Ratsit, Mr.koll, Upplysningar och Hitta. Jag har tagit bort mina personuppgifter på alla sidor jag har hittat och vill erbjuda en tjänst där människor kan betala för att jag ska ta bort dessa uppgifter till dem. Det ska fungera genom att de signerar en gång med bankid till mitt företag så att jag får fullmakt att ta bort deras uppgifter. Vissa sidor behöver man göra detta en gång om året och då ska jag också hålla koll på när detta behöver uppdateras. De kan även betala för att jag ska sudda ut deras fastigheter och fordon på Google maps. Då blir det som en dimma över deras hus och fordon när man söker adressen på Google maps. Målgruppen jag vill rikta in mig på är äldre som inte förstår sig på teknik. Men även yngre människor som inte vet om att man kan ta bort sina uppgifter från dessa olika sidor. Målgruppen är även de som vill ha ett säkrare liv och de som kanske inte vill att andra ska kunna ta reda på vad de tjänar. 
+
+Problemet jag vill lösa är att personliga uppgifter inte är personliga längre. Alla privatpersoner och företag kan få tag på ens uppgifter och detta kan vara en säkerhetsrisk. Säkerhetsrisken kan handla till exempel om någon planerar ett inbrott, kan de se på Google maps, hur de ska ta sig in i huset och vilka fordon som finns på tomten. Ett annat problem jag vill lösa för klienterna är att det kan vara svårt att hitta hur man tar bort dessa uppgifter från sidorna. Det är även tidskrävande för att de är många olika sidor man behöver göra detta på och på vissa sidor behöver man göra ett konto och sedan signera igen. Dessa sidor har även avtal som gör att de kan lägga in uppgifterna igen efter till exempel 6 månader eller 1 år. Mitt företag ska uppdatera dessa sidor när detta händer eftersom människor själva kanske inte har tillräckligt med tekniska kunskaper eller tid för att göra detta.
+
+Det finns flera anledningar till varför någon skulle välja min tjänst. Det blir en enkelhet och bekvämlighet för dem och de sparar tid genom att betala mitt företag. Det ökar även deras trygghet och säkerhet och är en långsiktig lösning. Det finns ett växande behov eftersom fler blir medvetna om att deras uppgifter används online. Detta kommer öka efterfrågan på tjänster som skyddar deras integritet. Därför kommer min tjänst bli både relevant och efterfrågad.
+
+En SWOT-analys är ett verktyg för att hitta styrkor, svagheter, möjligheter och hot om en projektidé. Med SWOT-analysen kan man se idén både inifrån och utifrån. När man ser projektidén inifrån tittar man på vad som är starkt och svagt med idén och vilka förutsättningar skaparen har. Utifrån kan man se vad som händer i omvärlden som kan hjälpa projektidén eller fördärva. Med hjälp av SWOT får man en balans av verklighetskontakt och entusiasm.
+
+De styrkor min idé har är att det är en unik tjänst med en tydlig nisch och med snabb leverans. Styrkorna idén också har är att jag har tillräckligt med datorkunskaper för att utföra detta själv och att jag läser informationen som finns på avtal på dessa sidor som andra inte läser. Jag kan även dokumentera och övervaka när uppgifterna kommer läggas till på sidorna igen. Styrkorna är också att jag inte ska använda mig av enbart teknisk marknadsföring eftersom det finns människor som inte är så tekniska. Jag kan till exempel använda flygblad för att marknadsföra till äldre människor. En annan styrka min idé har är att hemsidan för marknadsföring kan göras av min svärbror som är programmerare. 
+
+Svagheterna med min idé är att priset för tjänsten är svår att räkna på. Jag behöver även hitta ett sätt eller ett system som ger mig fullmakt på dessa sidor när kunden signerar en gång med bankid till mitt företag. En svaghet är också hur jag ska bygga en webbsida som kan, med ett AI-system, hitta när kundernas personuppgifter blir upplagda på dessa sidor igen. De möjligheter min idé har är att det finns en stor efterfrågan och en stor målgrupp som inte vill ha sin personliga information på internet och inte vet hur man tar bort den. Vissa vet inte att de kan ta bort informationen. De hot som kan finnas mot min idé är vid marknadsföringen på sociala medier har vissa människor inte tillit till att betala för en tjänst de inte litar på. Ett annat hot är konkurrensen där det finns andra webbplatser som erbjuder samma tjänst.
+
+Enligt SWOT- analysen behöver jag fokusera mer på hur min idé ska vara unik och kunna konkurrera ut de andra företagen som erbjuder samma tjänst. Jag behöver även ta reda på om det finns ett sätt att få en fullmakt att ta bort dessa uppgifter genom att de enbart behöver signera med bankid en gång till mitt företag.
+
+Del 2 Lär av en känd entreprenör
+
+Elon Musk är en av världens mest kända entreprenörer och han har varit med och skapat eller utvecklat flera stora företag som till exempel Tesla, SpaceX , Paypal och neutral link (Leah Generud, 2024-11-20). Han har alltså jobbat i flera branscher men har alltid fokuserat på innovation och framtidens teknik. Anledningen till att han började med SpaceX var för att han räknade på all material och bränsle och insåg att han kunde bygga ett rymdskepp billigare. Detta gjorde att han kunde komma längre än konkurrenterna och på så sätt har dessa möjligheter gjort att han kommit så här långt (Emanuel Sidea, 2021-01-25).
+
+Jag tror att Elon Musk har lyckats eftersom han vågar ta stora risker och satsar mycket pengar, tid och energi i sina idéer som andra tycker är svåra. Han tänker även långsiktigt vad människor kan behöva som som till exempel hållbar och ren energi till fordon för att minska utsläppen. Han tänker på miljön som är en av de största problemen människor har med klimatförändringar och energifrågor. Elon Musk gav aldrig upp trots att han skickade upp flera rymdskepp och misslyckades. Han fortsatte tills han till sist lyckades skicka upp ett rymdskepp. 
+
+Lärdomarna jag tar med mig från Elon Musk till mitt eget projekt är att teknik är något som fortsätter växa och därför är det bra om jag bygger en affärsidé inom teknik. Jag ger även människor något som är viktigt för dem som att skydda deras personliga uppgifter. Elon Musk skyddar miljön som också är viktigt för människor. Man ska vilja göra en förändring för framtiden och för människans bästa. Jag tar även med mig att allting är möjligt så länge man tror på sin idé även om man tvivlar ibland. Man måste våga testa och misslyckas för att lära sig utveckla sin idé.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Referenser
+
+Leah Generud, 2024-11-20, https://nu.se/sa-gar-alla-elon-musks-foretag/
+
+Emanuel Sidea, 2021-01-25, https://www.fokus.se/utrikes/kriget-om-rymden-sa-tog-elon-musk-stafettpinnen-i-rymdkapplopningen/ 
+

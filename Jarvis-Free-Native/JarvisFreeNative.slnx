@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JarvisFreeNative/JarvisFreeNative.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JarvisFreeNative.Tests/JarvisFreeNative.Tests.csproj" />
+  </Folder>
+</Solution>

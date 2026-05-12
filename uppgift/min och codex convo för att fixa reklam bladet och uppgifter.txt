@@ -1,0 +1,251 @@
+ge mig en play jag själv kan välja vad vi kan göra för att få arbetet att bli bättre
+17:14
+
+Styrt samtal
+plan
+
+
+Arbetade i 32s
+Plan För Nästa Utveckling
+Jag rekommenderar att vi kör Jarvis i den här ordningen:
+
+Stabilisera grunden
+Fixa kvarvarande mojibake/svenska textfel, minska startup-strul, kontrollera WebView/NeuroLinked-start och hålla build grön.
+
+Göra minnet användbart
+Skapa tydligare minnesflöde: vad Jarvis sparar, vad som är viktigt, vad som ska glömmas, och hur minnen visas i minnesbryggan.
+
+Förbättra Codex-agenten
+Göra Jarvis bättre på att faktiskt jobba i datorn: läsa filer, ändra kod, köra tester, söka webben och rapportera tydligt vad den gjort.
+
+Bygga ut Jarvis-bryggan
+Visa riktiga aktiva jobb: “Jarvis tänker”, “söker webben”, “ändrar fil”, “bygger projekt”, “sparar minne”, “fel uppstod”.
+
+Förfina dashboarden
+Göra kosmos/hjärnan snyggare, bättre puls mellan hjärnregioner, tydligare chatt, bättre panelplacering och mer svensk Jarvis-känsla.
+
+Röst och mobilförberedelse
+Förbättra mic/speech-to-text först, sedan planera ett webbläge/API så Jarvis senare kan nås från telefonen.
+
+Min rekommenderade start: steg 1 + 2 först. Då blir Jarvis stabilare och börjar kännas mer “levande” eftersom den minns bättre.
+
+Skriv bara “kör steg 1” eller “kör 1 och 2” så börjar jag.
+
+
+
+
+
+17:14
+uför nr 1 och sedan ge mig resterande av listan så vi bockar av 
+17:17
+
+Styrt samtal
+utför
+
+
+Arbetade i 13m 39s
+Steg 1 Är Avbockat
+Jag stabiliserade grunden:
+
+Fixade mojibake/control-character i aktiv JarvisForm.cs.
+Fixade svenska dashboardtexter, t.ex. Öppna via Jarvis.exe....
+Lade till kö för Jarvis-svar om WebView/dashboarden inte hunnit bli redo än.
+Dashboarden skickar nu jarvis_dashboard_ready, så första svaren inte ska tappas.
+Uppdaterade handoff/roadmap så nästa AI vet vad som är löst.
+Verifierat med:
+
+node --check för dashboard-JS
+inline dashboard-script check
+py -3.13 -m py_compile neurolinked\server.py
+py -3.13 tests\neurolinked_hippocampus_regression.py
+dotnet run --project tests\JarvisApp.Tests\JarvisApp.Tests.csproj
+dotnet build app\Jarvis.csproj -c Release -o app\build-verify
+Enda kvarvarande varningen är den gamla WindowsBase-varningen.
+
+Resterande Lista
+
+Stabilitet först: ✅ klar
+Bättre minne: ☐ nästa rekommenderade
+Förbättra Codex-agenten: ☐
+Bygga ut Jarvis-bryggan: ☐
+Förfina dashboarden: ☐
+Röst och mobilförberedelse: ☐
+
+OPEN_ISSUES.md
+Dokument · MD
+
+Öppna
+
+
+BUGFIX_ROADMAP.md
+Dokument · MD
+
+Öppna
+
+
+CURRENT_STATE.md
+Dokument · MD
+
+Öppna
+
+
+LEARNED_PATTERNS.md
+Dokument · MD
+
+Öppna
+
+
+SESSION_LOG.md
+Dokument · MD
+
+Öppna
+
+7 filer har ändrats
++144
+-26
+Ångra
+AI_HANDOFF/BUGFIX_ROADMAP.md
+AI_HANDOFF/CURRENT_STATE.md
+AI_HANDOFF/MEMORY/LEARNED_PATTERNS.md
+AI_HANDOFF/MEMORY/OPEN_ISSUES.md
+AI_HANDOFF/MEMORY/SESSION_LOG.md
+app/UI/JarvisForm.cs
+neurolinked/dashboard/index.html
+
+
+
+
+17:31
+gör nr 2
+20:03
+
+
+Arbetade i 17m 28s
+Nr 2 är utfört: Bättre minne.
+
+Jarvis 2.0.4 kan nu:
+
+spara tydliga minnen med kom ihåg att ...
+återkalla med vad minns du om ...
+använda relevant minneskontext i vanlig OpenAI/Groq-chat utan att ändra synlig chatthistorik
+söka minnet bättre med säkrare FTS-termer och fallback-sökning
+Viktiga filer: JarvisMemoryCommand.cs, JarvisForm.cs, ChatDatabase.cs.
+
+Verifierat:
+
+dotnet run --project tests\JarvisApp.Tests\JarvisApp.Tests.csproj passerar
+dotnet build app\Jarvis.csproj -c Release -o app\build-verify passerar
+Endast den gamla WindowsBase-varningen finns kvar
+Checklistan nu:
+
+Stabilitet först: klart
+Bättre minne: klart
+Förbättra Codex-agenten: nästa
+Bygga ut Jarvis-bryggan
+Förfina dashboarden
+Röst och mobilförberedelse
+
+CURRENT_STATE.md
+Dokument · MD
+
+Öppna
+
+
+BRAIN_MEMORY_SYSTEM.md
+Dokument · MD
+
+Öppna
+
+
+README.md
+Dokument · MD
+
+Öppna
+
+
+DECISIONS.md
+Dokument · MD
+
+Öppna
+
+
+OPEN_ISSUES.md
+Dokument · MD
+
+Öppna
+
+
+LEARNED_PATTERNS.md
+Dokument · MD
+
+Öppna
+
+
+BUGFIX_ROADMAP.md
+Dokument · MD
+
+Öppna
+
+
+SESSION_LOG.md
+Dokument · MD
+
+Öppna
+
+
+PROJECT_CONTEXT.md
+Dokument · MD
+
+Öppna
+
+14 filer har ändrats
++541
+-98
+Ångra
+AI_HANDOFF/BRAIN_MEMORY_SYSTEM.md
+AI_HANDOFF/BUGFIX_ROADMAP.md
+AI_HANDOFF/CURRENT_STATE.md
+AI_HANDOFF/MEMORY/DECISIONS.md
+AI_HANDOFF/MEMORY/LEARNED_PATTERNS.md
+AI_HANDOFF/MEMORY/OPEN_ISSUES.md
+AI_HANDOFF/MEMORY/PROJECT_CONTEXT.md
+AI_HANDOFF/MEMORY/SESSION_LOG.md
+README.md
+app/Core/ChatDatabase.cs
+app/Core/JarvisMemoryCommand.cs
+app/Jarvis.csproj
+app/UI/JarvisForm.cs
+tests/JarvisApp.Tests/Program.cs
+
+
+
+
+20:21
+testa nr 1 och 2 för att se att dem funkar som du nyss har gjort
+21:30
+
+
+Arbetade i 1m 39s
+Nr 1 och 2 är testade.
+
+Nr 1 Stabilitet: OK
+Dashboard/bridge-koden kompilerar/syntax-checkar, readiness-handshake finns kvar, NeuroLinked Python-regression passerar, och Jarvis bygger.
+
+Nr 2 Bättre minne: OK
+C#-testerna passerar och täcker de nya minneskommandona/sökningen: kom ihåg att ... och vad minns du om ....
+
+Verifierat med:
+
+dotnet run --project tests\JarvisApp.Tests\JarvisApp.Tests.csproj
+dotnet build app\Jarvis.csproj -c Release -o app\build-verify
+node --check på dashboardmoduler
+py -3.13 -m py_compile neurolinked\server.py
+py -3.13 tests\neurolinked_hippocampus_regression.py
+Enda kvarvarande varningen är den gamla WindowsBase-varningen. Bygget visar Jarvis 2.0.4.0.
+
+
+
+
+
+21:32
+rätta till den enda kvar varande varningen sen utför nr 3

@@ -1,0 +1,11 @@
+{
+  "provider": "whisper.cpp",
+  "model": "base",
+  "language": "sv",
+  "runtime": "F:\\Jarvis-Free-Native\\voice\\providers\\whisper.cpp\\runtime\\Release\\whisper-cli.exe",
+  "modelPath": "F:\\Jarvis-Free-Native\\voice\\providers\\whisper.cpp\\models\\ggml-base.bin",
+  "online": false,
+  "requiresApiKey": false,
+  "inputFormatsTested": ["mp3"],
+  "notes": "Default local STT provider for Jarvis-Free-Native. Audio transcript should be routed into Jarvis-clean CommandRouterV1 after integration approval."
+}

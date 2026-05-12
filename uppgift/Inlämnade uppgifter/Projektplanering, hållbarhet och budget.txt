@@ -1,0 +1,130 @@
+Projektplanering, hållbarhet och budget
+Del 1: Projektplanering
+
+Målet med projektet är att skapa en tjänst för att privatpersoner ska kunna betala för att få bort sina personuppgifter från offentliga webbplatser som till exempel Ratsit, Hitta, Mr.koll. Mitt företag ska leverera en fungerande tjänst i form av hemsida eller formulär och en tydlig process där kunder kan signera fullmakt. Även genomförda borttagningar av kundernas personuppgifter och en kundsupport antingen via mail eller chatt. I företaget ska juridisk rådgivning inte ingå och inte heller en fullständig garanti av att alla uppgifter kan tas bort. Eftersom det finns en risk att vissa webbplatser kan neka att ta bort personuppgifterna.
+
+Till att börja med ska en research göras genom att ta reda på exakt vilka webbsidor som publicerar personuppgifter. Researchen ska också involvera hur man begär att ta bort personuppgifterna från de olika webbsidorna och om det finns webbsidor som inte accepterar att ta bort personuppgifter. I researchen ska det även undersökas hur det fungerar med fullmakt när kunden signerar med bankid till företaget. Därefter ska en planering göras för att bestämma pris för kunderna och skapa en process för kunderna som ger företaget en fullmakt. 
+
+Efter planeringen ska utveckling ske av hemsida eller formulär där kunden kan fylla i sina uppgifter, betala och signera med bankid. Hemsidan ska även ha kundsupport där kunden kan få hjälp antingen via mail eller chatt. Utveckling av en betalningslösning ska också göras där kunden ska kunna betala med faktura eller autogiro, eftersom kunden ska betala månadsvis. Till sist ska en testning utföras av tjänsten med både mina egna uppgifter och en testperson.
+
+Resurserna som krävs för projektet i tid är 4 veckor. Teknik som ska användas är en dator med tillgång till internet och ett samarbete med min svärbror som är IT-kunnig och som har hemsideverktyg. Jag behöver även ett samarbete med en jurist för att ta reda på hur det fungerar med fullmakt med bankid. Resurser som också behövs är ekonomi för att kunna betala för en domän, en server som hostar webbsidan och för att betala en jurist. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ganttschema
+
+
+
+
+
+Planeringen är uppdelad på fyra veckor. Varje rad visar vilken typ av arbete som ska göras och under vilken vecka arbetet sker.
+
+| Del av projektet | Vecka 1 | Vecka 2 | Vecka 3 | Vecka 4 |
+|---|---|---|---|---|
+| Undersökning | Ta reda på vilka sajter som publicerar personuppgifter. |  |  |  |
+| Undersökning | Undersöka hur man begär borttagning av personuppgifter från olika sajter. |  |  |  |
+| Undersökning | Undersöka om det går att få fullmakt när kunden signerar med BankID. |  |  |  |
+| Planering |  | Bestämma pris för tjänsten. |  |  |
+| Planering |  | Skapa en process för kunder så att företaget får fullmakt. |  |  |
+| Utveckling |  |  | Skapa hemsida eller formulär där kunden kan fylla i sina uppgifter. |  |
+| Utveckling |  |  | Sätta upp betalningslösning för tjänsten. |  |
+| Testning |  |  |  | Testa tjänsten på egna uppgifter och med en testperson. |
+| Milstolpe 1 |  |  | Färdig hemsida. |  |
+| Milstolpe 2 |  |  |  | Tjänsten är testad på en testperson. |
+
+Sammanfattning av tidsplanen:
+Vecka 1 fokuserar på undersökning av webbplatser, borttagning av personuppgifter och fullmakt med BankID.
+Vecka 2 fokuserar på planering, pris och kundprocess för fullmakt.
+Vecka 3 fokuserar på utveckling av hemsida eller formulär samt betalningslösning. Milstolpe 1 är att hemsidan är färdig.
+Vecka 4 fokuserar på testning av tjänsten med egna uppgifter och en testperson. Milstolpe 2 är att tjänsten är testad på en testperson.
+
+
+
+Del 2: Hållbarhet och ansvar
+
+Mitt företag kommer ta hänsyn till den ekonomiska hållbarheten genom att skapa en långsiktig verksamhet där intäkter och kostnader är i balans. Företaget kommer att drivas digitala och resulterar i att hålla kostnaderna nere. Målet är att skapa en stabil tjänst som kan växa och ge inkomster över tid. Eftersom företaget är digitalt har den en låg miljöpåverkan. Med en digital tjänst behövs ingen produktion eller transport av fysiska varor. För att inte påverka miljön kommer digital kommunikation användas istället för kommunikation med papper. Gröna hosting som företaget ska använda sig av är klimatvänligt genom att till exempel använda solceller och vindkraftverk. 
+
+Med företagets tjänster att skydda kundens integritet kommer risker minska för bedrägerier eller oönskad kontakt som leder till social hållbarhet. Kunden sparar därmed tid genom att vi förenklar den invecklade processen som behövs för att ta bort sina personliga uppgifter. Det etiska ansvaret ska tas hänsyn till genom att skydda kundernas personuppgifter med Dataskyddsförordningen. Med denna förordningen ska personuppgifter skyddas som till exempel namn, telefonnummer, adress och personnummer. Företaget ska ha ett samtycke från kunden för att kunna använda kundens personuppgifter under en viss tid. Företaget kommer också vara transparent med priserna och vara tydlig med vad tjänsten innehåller och inte innehåller genom att inte lova 100% borttagning av alla personuppgifter. För att skapa förtroende kommer tydlig information finns på hemsidan med kundrecensioner. Även en säker betalning ska finnas på hemsidan med en kundsupport.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Del 4: Resultatbudget och likviditetsbudget
+Resultatbudget (Första månaden)
+
+Intäkter
+Belopp
+20 kunder x 300kr per kund
+6 000kr
+Kostnader
+
+
+Öppna Aktiebolag 
+25 000kr
+Jurist (1 timme)
+2 000kr
+Hemsida + Hosting
+300kr
+Marknadsföring 
+1 000kr
+IT-kunnig (svärbror)
+0kr
+Övrigt 
+500kr
+Totala kostnader
+28 800
+Resultat (förlust)
+-22 800
+
+
+Likviditetsbudget (En månad)
+
+Intäkter
+Belopp
+20 kunder x 300kr per kund
+6 000kr
+Kostnader
+
+
+Hemsida + Hosting
+300kr
+Marknadsföring 
+1 000kr
+Övrigt 
+500kr
+Totala kostnader
+1 800kr
+Resultat (vinst)
+4 200kr
+
+
+
+
+
+Budgeten visar både resultatbudgeten och resultatbudgetens finansiella styrkor och svagheter. Resultatbudgeten som gjordes över första månaden företaget startar på kommer innehålla en förlust på 22 800kr. Men kan också anses vara en investering i företaget i längden. I likviditetsbudgeten som visar budgeten över en månad blev det en vinst på 4 200kr. I längden kommer företaget att gå i vinst jämfört med första månaden som företaget startar på. De största kostnaderna är att starta ett aktiebolag och anställa en jurist för rådgivning. Dessa kostnader kommer inte att finnas efter första månaden. 
+
+Marknadsföringskostnaderna kan sänkas med marknadsföring på sociala medier. Processen kan också göras mer effektiv för att hinna med fler kunder för att få in mer i intäkter. Genom att förbättra ekonomin på detta sätt kan kvalitet och hållbarhet bibehållas.
+

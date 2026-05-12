@@ -1,0 +1,6 @@
+bin/
+obj/
+.tts_cache/
+data/memory.md
+workspace/**
+!workspace/README.md
